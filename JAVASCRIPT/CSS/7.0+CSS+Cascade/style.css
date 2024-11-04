@@ -1,0 +1,31 @@
+/* Don't change the existing CSS. */
+
+.box {
+  background-color: blue;
+  padding: 10px;
+}
+
+p {
+  color: yellow;
+  margin: 0;
+  padding: 0;
+}
+
+.white-text{
+  color: white;
+  background-color: red;
+  padding: 10px;
+}
+
+.inner-box{
+  margin: 0;
+  padding: 0;
+}
+
+#outer-box{
+  border: solid maroon 10px;
+  margin-top: 250px;
+}
+
+
+
