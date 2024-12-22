@@ -1,0 +1,41 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- <bean id="alien" class="com.spring.Alien" scope="prototype"></bean>   -->
+
+    <bean id="alien" class="com.spring.Alien" scope="prototype" autowire="byType">   <!-- Prototype is used to create different object in every call-->
+        <!-- <property name="age" value="21">
+        </property> -->
+        <property name="age" value="21"/>
+         <!-- <property name="com" ref="com9"/> -->
+        <property name="com" >
+            <bean id="com9" class="com.spring.Laptop" primary="true">   <!-- Inner bean -->
+            </bean>
+
+        </property>
+
+        <!-- <constructor-arg  type="com.spring.Laptop" ref="lap1"/>
+        <constructor-arg  type="int" value="21"/> -->
+
+        <!-- <constructor-arg  index="1" ref="com"/>
+        <constructor-arg  index="0" value="21"/> -->
+
+        <!-- <constructor-arg  name="com" ref="com"/> -->
+        <!-- <constructor-arg  name="age" value="21"/> -->
+
+    </bean>
+    
+    <!-- <bean id="com" class="com.spring.Laptop" primary="true">
+    </bean>-->
+
+    <bean id="com" class="com.spring.Laptop">
+    </bean>
+
+    <bean id="com1" class="com.spring.Desktop" lazy-init="true">
+    </bean> 
+
+    <!--<bean class="com.spring.Desktop" lazy-init="true">
+    </bean> -->
+</beans>
