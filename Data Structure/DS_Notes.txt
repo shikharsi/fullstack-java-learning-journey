@@ -1,0 +1,104 @@
+Data Structure Notes: 
+
+1. Searching :- We used this algorithm for search element in Data structure like array, linked-list etc.
+
+    -> Linear search :- A search algorithm that checks each element in a list one by one until the target element is found or the list ends.
+    -> Binary search :- A fast search algorithm that works on sorted lists by repeatedly dividing the list in half and checking if the 
+    target is in the left or right half.
+
+2. Sorting :- Put array or linked list in sorting way
+
+    ->Bubbel sort:-
+        Concept: Repeatedly swaps adjacent elements if they are in the wrong order, bubbling the largest (or smallest) element to its correct position.
+        Time Complexity:
+        Best: O(n) (if already sorted)
+        Worst: O(n²)
+        Space Complexity: O(1)
+        Steps:
+        Compare adjacent elements.
+        Swap if needed.
+        Repeat until no swaps are needed.
+
+    ->Selection Sort:-
+        Concept: Repeatedly selects the minimum element and swaps it into place.
+        Time Complexity:
+        Best/Worst: O(n²)
+        Space Complexity: O(1)
+        Steps:
+        Find the minimum in unsorted part.
+        Swap with the first unsorted element.
+        Repeat until sorted.
+
+    ->Insertion Sort:-
+        Concept: Builds the sorted array one element at a time.
+        Time Complexity:
+        Best: O(n) (if already sorted)
+        Worst: O(n²)
+        Space Complexity: O(1)
+        Steps:
+        Compare current element with sorted part.
+        Insert it in the correct position.
+        Repeat for all elements.
+
+    ->Quick Sort:-
+        Concept: Divides and conquers by selecting a pivot and sorting sub-arrays.
+        Time Complexity:
+        Best/Average: O(n log n)
+        Worst: O(n²)
+        Space Complexity: O(log n)
+        Steps:
+        Choose a pivot.
+        Partition array into less than and greater than pivot.
+        Recursively sort sub-arrays.
+
+    ->Merge Sort:-
+        Concept: A divide-and-conquer algorithm that splits the array into halves, recursively sorts each half, and then merges them back together.
+        Time Complexity:
+        Best: O(n log n)
+        Worst: O(n log n)
+        Space Complexity: O(n)
+        Steps:
+        Split the array into two halves.
+        Recursively sort each half.
+        Merge the two sorted halves into a single sorted array.
+
+Stack:- 
+    Definition: A collection that follows the Last In, First Out (LIFO) principle.
+    Operations:
+    Push: Add an element to the top.
+    Pop: Remove the top element.
+    Peek/Top: View the top element without removing it.
+    isEmpty: Check if the stack is empty.
+    Size: Return the number of elements.
+    Use cases: Undo operations, expression evaluation (postfix), recursion stack.
+
+Queue:- 
+    Definition: A collection that follows the First In, First Out (FIFO) principle.
+    Operations:
+    Enqueue: Add an element to the rear.
+    Dequeue: Remove an element from the front.
+    Front/Peek: View the front element without removing it.
+    isEmpty: Check if the queue is empty.
+    Size: Return the number of elements.
+    Use cases: Scheduling, breadth-first search (BFS), handling requests in order.
+
+Tree:- 
+    Definition: A hierarchical structure with nodes connected by edges. It has a root node and child nodes.
+    Basic Terminology:
+    Root: The top node of the tree.
+    Parent: A node that has children.
+    Child: A node derived from another node (its parent).
+    Leaf: A node with no children.
+    Depth: The distance from the root node to the current node.
+    Height: The longest path from a node to a leaf.
+    Subtree: A tree rooted at a node.
+    Common Types:
+    Binary Tree: Each node has at most two children.
+    Binary Search Tree (BST): A binary tree where left child < parent < right child.
+    Balanced Tree: The heights of the subtrees of any node differ by at most one.
+    AVL Tree: A self-balancing binary search tree.
+    Traversal:
+    Inorder: Left, Root, Right.
+    Preorder: Root, Left, Right.
+    Postorder: Left, Right, Root.
+    Level-order: Breadth-first traversal (using a queue).
