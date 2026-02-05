@@ -1,0 +1,151 @@
+1. DI-> Dependency is a service, object or data that a class need to perform its functionality. DI is a code pattern in which a class asks for dependencies from external source rather than creating them itself.
+	Ex.- Using dataservies for using variable in all components unser module
+
+2. Directives:- Directives are class that add additionally behaviour to element in your angular application.
+There are 3 types of directives
+SAC->    Structure 	        Architecture  		               Component
+	*ngfor or *ngif		ngModule or ngstyle or ngclass		we can give any name and have separate MVC
+
+3. Modules: Modules in Angular are containers for a cohesive block of code dedicated to a specific purpose. They encapsulate components, directives, pipes, and services.
+
+4.Decorators: Decorators are functions that add metadata to classes, methods, or properties, allowing Angular to understand how to process them.
+Types of Decorators:
+@NgModule: Marks a class as an Angular module.
+@Component: Defines a component and its metadata (selector, template, styles).
+@Injectable: Marks a class as a service that can be injected into other components or services.
+
+5.Annotations: Annotations are a specific kind of metadata that decorators provide. In Angular, they define the behavior and properties of a class.
+ex.-The terms "decorators" and "annotations" are often used interchangeably, but "decorators" is the broader term for the function that applies metadata, while "annotations" refer to the metadata itself.
+
+6. Lazy Loading: Lazy loading is a design pattern that loads modules only when they are needed, rather than loading all modules at startup. This can significantly improve application performance and loading time.
+
+
+7. Services: Services are singleton objects that encapsulate business logic or shared data and can be injected into components or other services.
+
+
+
+
+8. Component life cycle:- the component lifecycle consists of a series of events that occur from the creation of a component to its destruction. Understanding these lifecycle hooks helps you manage component behavior and resource allocation effectively. Here’s an overview of the key lifecycle phases and the associated hooks:
+
+Lifecycle Phases
+Creation:This phase involves instantiating the component and initializing its properties.
+Change Detection: Angular checks for changes in data and updates the DOM accordingly.
+Destruction: This phase involves cleaning up before the component is removed from the DOM.
+
+Key Lifecycle Hooks
+ngOnInit --> ngOnChanges --> ngDoCheck --> ngAfterContentInit --> ngAfterContentChecked --> ngAfterViewInit --> ngAfterViewChecked --> ngOnDestroy
+
+
+9. Content Projection: Allows you to insert dynamic content into components, enhancing reusability and flexibility. You can use both basic and named content projection to control where and how content is rendered within components.
+
+
+
+10. Rxjs observer and observable:
+Observables are streams of data that can emit multiple values over time.
+Observers define how to react to those emitted values, errors, and completion events.
+
+
+
+11.Validations:-
+Template-Driven Forms:
+Use Angular directives like required, minlength, etc.
+Validation messages are displayed using the form control state.
+
+Reactive Forms:
+Use Validators in the FormBuilder.
+More explicit control over validation logic.
+Easier to manage complex forms and validation scenarios.
+
+12. Angular Pipes:
+Pipes are a powerful feature for transforming data in Angular templates.
+They can format dates, currencies, numbers, and more, enhancing the presentation of data.
+You can create custom pipes to handle specific transformation needs in your application.
+Pipes help keep templates clean and concise by handling data transformations declaratively.
+
+13.Change detection:
+Change detection is a key feature in Angular that keeps the UI in sync with the underlying data model.
+Angular uses Zone.js to automatically trigger change detection on asynchronous operations.
+You can optimize performance with the OnPush change detection strategy.
+Lifecycle hooks and ChangeDetectorRef allow for greater control over the change detection process.
+
+
+14.Making Http Calls:
+HttpClient is the primary way to make HTTP requests in Angular.
+It provides methods for making various types of requests (GET, POST, PUT, DELETE).
+Encapsulating HTTP logic in services promotes separation of concerns and makes your code cleaner.
+Always handle errors to ensure a smooth user experience.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sure! Here’s an overview of the specified Angular topics:
+
+1. View Encapsulation
+View encapsulation in Angular is a mechanism that controls how styles are applied to components. It ensures that the styles defined in a component are scoped only to that component and do not affect the global styles or styles of other components. Angular offers three types of view encapsulation:
+
+Emulated: This is the default mode. Angular adds unique attributes to the HTML elements in the component’s template and scopes styles based on those attributes. This allows the styles to be applied only to the specific component.
+
+Native: This uses the Shadow DOM, which is a web standard that encapsulates styles and markup. However, not all browsers support it.
+
+None: This mode allows styles defined in the component to affect all other components, essentially making it a global style.
+
+2. JIT and AOT Compiler
+Angular provides two compilation modes:
+
+Just-in-Time (JIT) Compilation: This compiles the Angular application in the browser at runtime. It's useful for development because it allows for quick iterations and debugging. However, it results in larger bundle sizes and slower load times since the compilation happens in the browser.
+
+Ahead-of-Time (AOT) Compilation: This compiles the application at build time, producing a smaller and faster application bundle. With AOT, templates are compiled into JavaScript code during the build process, leading to quicker rendering and fewer errors in production.
+
+3. Change Detection
+Change detection in Angular is the mechanism that keeps the view in sync with the model. Angular uses a tree of components to detect changes and update the DOM accordingly. Change detection is triggered in several scenarios, such as:
+
+User interactions (clicks, typing, etc.)
+HTTP requests
+Timers (setTimeout, setInterval)
+Angular employs a strategy called "zone.js," which helps in tracking asynchronous operations and determining when to run change detection. It also allows for different change detection strategies, such as Default and OnPush, where OnPush optimizes performance by checking for changes only when specific input properties change or events occur.
+
+4. Routing
+Routing in Angular allows you to navigate between different views or components in a single-page application (SPA). The Angular Router enables this navigation by mapping paths to components. Key concepts include:
+
+Routes: Defines the mapping between a path and the component to display.
+RouterModule: A module that provides the necessary directives and services for routing.
+RouterLink: A directive that creates links to different routes.
+Router Outlet: A placeholder in the template where the routed component will be displayed.
+Routing supports parameters, guards, lazy loading, and route resolvers, which enhance the application's navigation and structure.
+
+5. Pure and Impure Pipes
+Pipes in Angular are used to transform data for display in templates. They can be categorized into two types:
+
+Pure Pipes: These pipes only re-evaluate when their input reference changes. They are efficient because they don’t trigger change detection unless the input changes. For example, date and currency pipes are pure pipes.
+
+Impure Pipes: These pipes re-evaluate on every change detection cycle, regardless of input changes. They can be useful for scenarios where data is constantly changing (like animations). However, they may negatively impact performance due to frequent re-evaluation. An example of an impure pipe is a custom pipe that sorts an array that could change frequently.
+
+
+
+
+

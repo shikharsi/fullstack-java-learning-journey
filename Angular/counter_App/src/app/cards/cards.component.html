@@ -1,0 +1,11 @@
+<div class="card">
+    <h3>{{title()}}</h3>
+    <p>{{description()}}</p>
+
+    <ng-content></ng-content>
+</div>
+
+
+<app-button [label]="'save'" (clicked)="onSave($event)"></app-button>
+
+<p>{{message}}</p>

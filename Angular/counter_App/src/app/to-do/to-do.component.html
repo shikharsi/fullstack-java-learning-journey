@@ -1,0 +1,20 @@
+<h2>Todo App!!!</h2>
+
+<input placeholder="Write Something..."
+[value]="newToDo()"
+(input)="newToDo.set($any($event.target).value)"
+/>
+<button (click)="addToDo()">Add</button>
+<hr>
+
+<ul>
+    @for(todo of todos();track $index){
+        <span>{{$index+1}}</span>
+        <span (click)="toggelToDo($index)"
+        [style.text-decoration]="todo.done?'line-through':'none'">
+        {{todo.text}}
+        </span>
+        <button (click)="removeToDo($index)">Delete</button>
+        <br>
+    }
+</ul>

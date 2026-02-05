@@ -1,0 +1,92 @@
+<h1>Simple Counter App</h1>
+<!-- 
+<p class="count">{{ count }}</p>
+
+<div class="btns">
+  <button (click)="handleAdd()">+</button>
+  <button (click)="handleMinus()">-</button>
+  <button (click)="handleReset()" class="reset">Reset</button>
+  <button (click)="handle('plus')">+</button>
+  <button (click)="handle('minus')">-</button>
+  <button (click)="handle('reset')" class="reset">Reset</button>
+</div>
+
+<input (input)="updateName($any($event.target).value)" placeholder="Give name">
+<p>Your name : {{name}}</p>
+
+<input (input)="city=$any($event.target).value" placeholder="Give city">
+<p>Your city : {{city}}</p>
+
+<input #UserEmail placeholder="Email id ">
+
+<button (click)="getEmail(UserEmail.value)">Get Email</button>
+
+<p>{{email}}</p> -->
+
+
+<!-- <input #ageV (input)="updateAge(ageV.value)" placeholder="Enter your age" />
+@if(age >= 60){
+    <p>Senior Citizen</p>
+} @else if (age >= 18){
+    <p>Adult</p>
+} @else if (age >= 13){
+    <p>Teenager</p>
+} @else if (age >= 0){
+    <p>Child</p>
+} @else {
+    <p>Invalid Age</p>
+} -->
+
+
+<!-- <h4>Signal  </h4>
+<p> Value : {{val}}</p>
+<p> count : {{num()}}</p>
+<button (click)="num.set(50)">update signal</button>
+<button (click)="Increment()">Increment</button>
+<button (click)="Decrement()">Decrement</button>
+<button (click)="Reset()">Reset</button> -->
+
+
+<!-- <p>{{count()}}</p>
+<p>{{name()}}</p>
+<p>{{isActive()}}</p>
+
+@for(num of numbers(); track $index){
+    <p>{{num}}</p>
+}
+
+<h4>Users : {{user().name}}  || {{user().age}}</h4> -->
+<!-- <button (click)="name.set('Arjun')">update signal</button>
+<button (click)="numbers.set([1425,785])">update signal</button>
+<button (click)="user.set({name:'ss',age:00})">update signal</button> -->
+
+<!-- <button (click)="addNumber()">update signal</button> -->
+
+<!-- <h1>{{this.count()}}</h1> -->
+<!-- <h1>{{this.doubleCount()}}</h1>
+<h1>{{this.tripleCount()}}</h1> -->
+<!-- <button (click)="increment()">+</button>
+
+<h1>{{fullName()}}</h1> -->
+
+<!-- <P>{{lName |uppercase}}</P>
+<p>{{ uName | lowercase }}</p>
+
+<p>Short Date : {{today | date:'short'}}</p>
+<p>Full Date :  {{today | date:'fullDate'}}</p>
+<p>Custom Date :  {{today | date:'dd/m/yyyy'}}</p>
+
+<p>INR : {{amount|currency: 'INR'}}</p>
+<p>USD : {{amount|currency: 'USD'}}</p>
+<p>EUR : {{amount|currency: 'EUR'}}</p>
+<p>Custom Formate : {{amount|currency: 'INR':'symbol':'1.0-0'}}</p> -->
+
+
+
+<h1>{{fullName|pipeShortName}}</h1>
+
+<p>{{usd|convert:usdToINR | currency:'INR'}}</p>
+
+<h1>{{num()}}</h1>
+
+<input type="number" [value]="num()" (input)="num.set($any($event.target).valueAsNumber || 0)"/>

@@ -1,0 +1,11 @@
+<p>signal-practise works!</p>
+
+
+
+<!-- <app-child [name]="username"></app-child> -->
+
+<!-- <app-child (notify)="onMessage($event)"></app-child>
+<p>Message : {{message}}</p> -->
+
+<app-child #child></app-child>
+<p>Message from child : {{child.message()}}</p>
